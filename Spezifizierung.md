@@ -1,5 +1,7 @@
 Einloggen mit User/PW im Web Client
 Tokens generieren für alle Clients
+Kommunikation passiert per Websocket zwischen Client und REST API
+Android App target v5
 
 REST API:
 - Basic Auth, um Token zu generieren
@@ -20,7 +22,3 @@ Token Daten:
 - Description string 
 - Icon string 
 - Permissions []string
-
-- Kommunikation passiert per Websocket zwischen Client und REST API
-- Android App target v5
-- 
