@@ -8,5 +8,19 @@ REST API:
  - Alles (App + Web Client)
 - 15 Zeichen
 
-App:
+Message Daten:
+    Token string
+    Message string
+    Title string
+    Priority int: Unterschiedliches Verhalten (Vibrieren etc.) auf dem Handy
+
+Token Daten:
+    Name string Anzeige in der Übersicht
+    DefaultTitle string Überschrift
+    Description string 
+    Icon string 
+    Permissions []string
+
+- Kommunikation passiert per Websocket zwischen Client und REST API
+- Android App target v5
 - 
