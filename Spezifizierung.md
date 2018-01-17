@@ -7,11 +7,11 @@ Kommunikation passiert per Websocket zwischen Client und REST API
 Android App target v5
 
 REST API:
-- Basic Auth, um Token zu generieren
-- Tokens haben unterschiedliche Rechte
- - Create (auf Server bzw. Nextcloud) kann nur neue Notifications hinzufügen
- - Alles (App + Web Client)
-- 15 Zeichen
+* Basic Auth, um Token zu generieren
+* Tokens haben unterschiedliche Rechte
+ * Create (auf Server bzw. Nextcloud) kann nur neue Notifications hinzufügen
+ * Alles (App + Web Client)
+* 15 Zeichen
 
 Message Daten:
 - Token string
