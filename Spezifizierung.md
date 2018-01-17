@@ -1,6 +1,9 @@
 Einloggen mit User/PW im Web Client
+
 Tokens generieren für alle Clients
+
 Kommunikation passiert per Websocket zwischen Client und REST API
+
 Android App target v5
 
 REST API:
